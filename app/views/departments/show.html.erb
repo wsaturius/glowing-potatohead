@@ -1,13 +1,6 @@
 <p style="color: green"><%= notice %></p>
 
 <%= render @department %>
-
-<div>
-  <%= link_to "Edit this department", edit_department_path(@department) %> |
-  <%= link_to "Back to departments", departments_path %>
-
-  <%= button_to "Destroy this department", @department, method: :delete %>
-</div>
 <h3>List of Students:</h3>
 
 <table>
@@ -28,3 +21,9 @@
     <% end %>
   </tbody>
 </table>
+<div>
+  <%= link_to "Edit this department", edit_department_path(@department) %> |
+  <%= link_to "Back to departments", departments_path %>
+
+  <%= button_to "Destroy this department", @department, method: :delete %>
+</div>
