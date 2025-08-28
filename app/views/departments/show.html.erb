@@ -1,6 +1,7 @@
 <p style="color: green"><%= notice %></p>
 
 <%= render @department %>
+
 <h3>List of Students:</h3>
 
 <table>
@@ -21,6 +22,30 @@
     <% end %>
   </tbody>
 </table>
+
+<h3>List of Teachers:</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Email</th>
+      <th>Specialization</th>
+      <th>Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <% @department.teachers.each do |teacher| %>
+      <tr>
+        <td><%= teacher.name %></td>
+        <td><%= teacher.email %></td>
+        <td><%= teacher.specialization %></td>
+        <td><%= teacher.status %></td>
+      </tr>
+    <% end %>
+  </tbody>
+</table>
+
 <div>
   <%= link_to "Edit this department", edit_department_path(@department) %> |
   <%= link_to "Back to departments", departments_path %>
